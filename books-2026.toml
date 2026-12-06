@@ -613,3 +613,14 @@ media = "paper"
 via = "Boulder Public Library"
 grade = "A-"
 pages = 433
+
+[books.the-dog-stars]
+title = "The Dog Stars"
+author = "Peter Heller"
+format = "text"
+genres = ["fiction"]
+finished = 2026-11-28
+media = "ebook"
+via = "Libby"
+grade = "A"
+pages = 314
