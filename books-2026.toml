@@ -624,3 +624,14 @@ media = "ebook"
 via = "Libby"
 grade = "A"
 pages = 314
+
+[books.indiana-jones-and-the-genesis-veils]
+title = "Indiana Jones and the Genesis Veils"
+author = ["Rob MacGregor"]
+format = "text"
+genres = ["pulp fiction"]
+finished = 2026-12-06
+media = "paper"
+via = "own"
+grade = "B-"
+pages = 293
