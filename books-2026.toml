@@ -635,3 +635,14 @@ media = "paper"
 via = "own"
 grade = "B-"
 pages = 293
+
+[books.this-is-what-happened]
+title = "This is What Happened"
+author = "Mick Heron"
+format = "text"
+genres = ["fiction"]
+finished = 2026-12-06
+media = "ebook"
+via = "Libby"
+grade = "A"
+pages = 273
