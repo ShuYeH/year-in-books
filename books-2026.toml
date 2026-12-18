@@ -646,3 +646,14 @@ media = "ebook"
 via = "Libby"
 grade = "A"
 pages = 273
+
+[books.and-the-world-spins-anyway]
+title = "And the World Spins Anyway"
+author = ["Georgie Jones"]
+format = "text"
+genres = ["poetry"]
+finished = 2026-12-17
+media = "paper"
+via = "own"
+grade = "A"
+pages = 113
