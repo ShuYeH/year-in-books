@@ -657,3 +657,14 @@ media = "paper"
 via = "own"
 grade = "A"
 pages = 113
+
+[books.the-stranger-diaries]
+title = "The Stranger Diaries"
+author = "Elly Griffiths"
+format = "text"
+genres = ["mystery"]
+finished = 2026-12-27
+media = "ebook"
+via = "Libby"
+grade = "A-"
+pages = 349
